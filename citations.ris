@@ -1,0 +1,731 @@
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Front Matter
+AU  - Hamilton, James D.
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.1
+EP  - iv
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - i
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.1
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Table of Contents
+AU  - Hamilton, James D.
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.2
+EP  - xii
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - v
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.2
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Preface
+AU  - Hamilton, James D.
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.3
+EP  - xvi
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - xiii
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.3
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Difference Equations
+AU  - Hamilton, James D.
+AB  - This book is concerned with the dynamic consequences of events over time. Let’s say we are studying a variable whose value at date <em>t</em> is denoted <em>y,.</em> Suppose we are given a dynamic equation relating the value <em>y</em> takes on at date <em>t</em> to another variable <em>w,</em> and to the value <em>y</em> took on in the previous period:  <tex-math>>${y_t} = \phi {y_{t - 1}} + {w_t}$.</tex-math> [1. 1. 1]  Equation [1.1.1] is a <em>linear first-order difference equation. A difference equation</em> is an expression relating a variable y<sub>t</sub> to its previous values. This is a <em>first-order</em> difference equation because only the
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.4
+EP  - 24
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 1
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.4
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Lag Operators
+AU  - Hamilton, James D.
+AB  - The previous chapter analyzed the dynamics of linear difference equations using matrix algebra. This chapter develops some of the same results using time series operators. We begin with some introductory remarks on some useful time series operators.  A time series is a collection of observations indexed by the date of each observation. Usually we have collected data beginning at some particular date (say, t = 1) and ending at another (say, t = T):  (y₁, y₂, . . . , y<sub>T</sub>).  We often imagine that we could have obtained earlier observations (y₀, y<sub>-₁</sub> y<sub>-₂</sub>, . . .) or later observations
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.5
+EP  - 42
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 25
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.5
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Stationary ARMA Processes
+AU  - Hamilton, James D.
+AB  - This chapter introduces univariate <em>ARMA</em> processes, which provide a very useful class of models for describing the dynamics of an individual time series. The chapter begins with definitions of some of the key concepts used in time series analysis. Sections 3.2 through 3.5 then investigate the properties of various <em>ARMA</em> processes. Section 3.6 introduces the autocovariance-generating function, which is useful for analyzing the consequences of combining different time series and for an understanding of the population spectrum. The chapter concludes with a discussion of invertibility (Section 3.7), which can be important for selecting the <em>ARMA</em> representation of an observed time
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.6
+EP  - 71
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 43
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.6
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Forecasting
+AU  - Hamilton, James D.
+AB  - This chapter discusses how to forecast time series. Section 4.1 reviews the theory of forecasting and introduces the idea of a linear projection, which is a forecast formed from a linear function of past observations. Section 4.2 describes the forecasts one would use for <em>ARMA</em> models if an infinite number of past observations were available. These results are useful in theoretical manipulations and in understanding the formulas in Section 4.3 for approximate optimal forecasts when only a finite number of observations are available.  Section 4.4 describes how to achieve a triangular factorization and Cholesky factorization of a variance-covariance matrix. These
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.7
+EP  - 116
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 72
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.7
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Maximum Likelihood Estimation
+AU  - Hamilton, James D.
+AB  - Consider an <em>ARMA</em> model of the form  [5.1.1]  with ε<sub>t</sub> white noise:  E(ε<sub>t</sub>) = 0 [5.1.2]  <tex-math>$E({\varepsilon _t}{\varepsilon _T}) = \left\{ {\begin{array}{*{20}{c}}</tex-math>  <tex-math>{{\sigma ^2}} \hfill & {for\,t = T} \hfill \\</tex-math>  <tex-math>0 \hfill & {otherwise.} \hfill \\</tex-math>  <tex-math>\end{array} } \right.$</tex-math> [5.1.3]  The previous chapters assumed that the population parameters (c, Φ<sub>₁</sub> . . . , Φ<sub>p</sub>, θ<sub>₁</sub>, . . . , θ<sub>q</sub>, σ²) were known and showed how population moments such as E(Y<sub>t</sub> Y<sub>t-j</sub>) and linear forecasts Ê(Y<sub>t+s</sub> Y<sub>t</sub>, Y<sub>t-₁</sub>, . . .) could be a calculated as functions of these population parameters. This chapter explores how to estimate the
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.8
+EP  - 151
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 117
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.8
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Spectral Analysis
+AU  - Hamilton, James D.
+AB  - Up to this point in the book, the value of a variable Y<sub>t</sub> at date t has typically been described in terms of a sequence of innovations <tex-math>$\{ {\varepsilon _t}\} _t^x = - \infty $</tex-math> in models of the form <tex-math>${Y_t} = \mu + \sum\limits_{j = 0}^x {{\psi _j}{\varepsilon _{t - j}}} $</tex-math>. The focus has been on the implications of such a representation for the covariance between Y<sub>t</sub> and Y<sub>T</sub> at distinct dates <em>t</em> and <em>T</em>. This is known as analyzing the properties of <tex-math>$\{ {Y_t}\} _t^x = - x$</tex-math> in the <em>time domain.</em>  This chapter instead describes the value of Y<sub>t</sub> as a weighted sum of periodic functions of the form cos(<em>ωt</em>) and sin(<em>ωt</em>), where ω denotes a particular frequency: <tex-math>${Y_t} = \mu + \int_0^\pi {\alpha (\omega )} \cdot \cos (\omega t)dw + \int_0^\pi {\delta (\omega )} \cdot \sin (\omega t)dw$</tex-math>. The
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.9
+EP  - 179
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 152
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.9
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Asymptotic Distribution Theory
+AU  - Hamilton, James D.
+AB  - Suppose a sample of <em>T</em> observations (y₁, y₂, . . . , y<sub>T</sub>) has been used to construct θ, an estimate of the vector of population parameters. For example, the parameter vector θ = (c, Φ₁, Φ₂, . . . Φ<sub>p</sub>, σ²)’ for an <em>AR(p)</em> process might have been estimated from an <em>OLS</em> regression of y<sub>t</sub> on lagged y’s. We would like to know how far this estimate θ is likely to be from the true value θ and how to test a hypothesis about the true value based on the observed sample of y’s.  Much of the distribution theory
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.10
+EP  - 199
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 180
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.10
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Linear Regression Models
+AU  - Hamilton, James D.
+AB  - We have seen that one convenient way to estimate the parameters of an autoregression is with ordinary least squares regression, an estimation technique that is also useful for a number of other models. This chapter reviews the properties of linear regression. Section 8.1 analyzes the simplest case, in which the explanatory variables are nonrandom and the disturbances are i.i.d. Gaussian. Section 8.2 develops analogous results for ordinary least squares estimation of more general models such as autoregressions and regressions in which the disturbances are non-Gaussian, heteroskedastic, or autocorrelated. Linear regression models can also be estimated by generalized least squares, which
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.11
+EP  - 232
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 200
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.11
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Linear Systems of Simultaneous Equations
+AU  - Hamilton, James D.
+AB  - The previous chapter described a number of possible departures from the ideal regression model arising from errors that are non-Gaussian, heteroskedastic, or autocorrelated. We saw that while these factors can make a difference for the smallsample validity of <em>t</em> and <em>F</em> tests, under any of Assumptions 8.1 through 8.6, the <em>OLS</em> estimator b<sub>T</sub> is either unbiased or consistent. This is because all these cases retained the crucial assumption that u<sub>t</sub>, the error term for observation t, is uncorrelated with x<sub>t</sub>, the explanatory variables for that observation. Unfortunately, this critical assumption is unlikely to be satisfied in many important applications.  Section
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.12
+EP  - 256
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 233
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.12
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Covariance-Stationary Vector Processes
+AU  - Hamilton, James D.
+AB  - This is the first of two chapters introducing vector time series. Chapter 10 is devoted to the theory of multivariate dynamic systems, while Chapter 11 focuses on empirical issues of estimating and interpreting vector autoregressions. Only the first section of Chapter 10 is necessary for understanding the material in Chapter 11.  Section 10.1 introduces some of the key ideas in vector time series analysis. Section 10.2 develops some convergence results that are useful for deriving the asymptotic properties of certain statistics and for characterizing the consequences of multivariate filters. Section 10.3 introduces the autocovariance-generating function for vector processes, which is
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.13
+EP  - 290
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 257
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.13
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Vector Autoregressions
+AU  - Hamilton, James D.
+AB  - The previous chapter introduced some basic tools for describing vector time series processes. This chapter looks in greater depth at vector autoregressions, which are particularly convenient for estimation and forecasting. Their popularity for analyzing the dynamics of economic systems is due to Sims’s (1980) influential work. The chapter begins with a discussion of maximum likelihood estimation and hypothesis testing. Section 11.2 examines a concept of causation in bivariate systems proposed by Granger (1969). Section 11.3 generalizes the discussion of Granger causality to multivariate systems and examines estimation of restricted vector autoregressions. Sections 11.4 and 11.5 introduce impulse-response functions and variance
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.14
+EP  - 350
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 291
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.14
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Bayesian Analysis
+AU  - Hamilton, James D.
+AB  - The previous chapter noted that because so many parameters are estimated in a vector autoregression, the standard errors for inferences can be large. The estimates can be improved if the analyst has any information about the parameters beyond that contained in the sample. Bayesian estimation provides a convenient framework for incorporating prior information with as much weight as the analyst feels it merits.  Section 12.1 introduces the basic principles underlying Bayesian analysis and uses them to analyze a standard regression model or univariate autoregression. Vector autoregressions are discussed in Section 12.2. For the specifications in Sections 12.1 and 12.2, the
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.15
+EP  - 371
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 351
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.15
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - The Kalman Filter
+AU  - Hamilton, James D.
+AB  - This chapter introduces some very useful tools named for the contributions of R. E. Kalman (1960, 1963). The idea is to express a dynamic system in a particular form called the <em>state-space representation.</em> The Kalman filter is an algorithm for sequentially updating a linear projection for the system. Among other benefits, this algorithm provides a way to calculate exact finite-sample forecasts and the exact likelihood function for Gaussian <em>ARMA</em> processes, to factor matrix autocovariance-generating functions or spectral densities, and to estimate vector autoregressions with coefficients that change over time.  Section 13.1 describes how a dynamic system can be written in
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.16
+EP  - 408
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 372
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.16
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Generalized Method of Moments
+AU  - Hamilton, James D.
+AB  - Suppose we have a set of observations on a variable y<sub>t</sub> whose probability law depends on an unknown vector of parameters θ. One general approach to estimating θ is based on the principle of maximum likelihood—we choose as the estimate θ the value for which the data would be most likely to have been observed. A drawback of this approach is that it requires us to specify the form of the likelihood function.  This chapter explores an alternative principle for parameter estimation known as <em>generalized method of moments (GMM).</em> Although versions of this approach have been used for a
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.17
+EP  - 434
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 409
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.17
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Models of Nonstationary Time Series
+AU  - Hamilton, James D.
+AB  - Up to this point our analysis has typically been confined to stationary processes. This chapter introduces several approaches to modeling nonstationary time series and analyzes the dynamic properties of different models of nonstationarity. Consequences of nonstationarity for statistical inference are investigated in subsequent chapters. Chapters 3 and 4 discussed univariate time series models that can be written in the form y<sub>t</sub> = μ + ε<sub>t</sub> + ψ₁ε<sub>t-1</sub> + ψ₂ε<sub>t-2</sub> + . . . = μ ψ(L)ε<sub>t</sub>, [15.1.1]  where <tex-math>$\sum\nolimits_{j = 0}^x {|{\psi _j}|} x$</tex-math>, roots of ψ(z) = 0 are outside the unit circle, and {ε<sub>t</sub>} is a white noise sequence with mean zero and
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.18
+EP  - 453
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 435
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.18
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Processes with Deterministic Time Trends
+AU  - Hamilton, James D.
+AB  - The coefficients of regression models involving unit roots or deterministic time trends are typically estimated by ordinary least squares. However, the asymptotic distributions of the coefficient estimates cannot be calculated in the same way as are those for regression models involving stationary variables. Among other difficulties, the estimates of different parameters will in general have different asymptotic rates of convergence. This chapter introduces the idea of different rates of convergence and develops a general approach to obtaining asymptotic distributions suggested by Sims, Stock, and Watson (1990).¹ This chapter deals exclusively with processes involving deterministic time trends but no unit roots.
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.19
+EP  - 474
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 454
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.19
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Univariate Processes with Unit Roots
+AU  - Hamilton, James D.
+AB  - This chapter discusses statistical inference for univariate processes containing a unit root. Section 17.1 gives a brief explanation of why the asymptotic distributions and rates of convergence for the estimated coefficients of unit root processes differ from those for stationary processes. The asymptotic distributions for unit root processes can be described in terms of functionals on Brownian motion. The basic idea behind Brownian motion is introduced in Section 17.2. The technical tools used to establish that the asymptotic distributions of certain statistics involving unit root processes can be represented in terms of such functionals are developed in Section 17.3, though
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.20
+EP  - 543
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 475
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.20
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Unit Roots in Multivariate Time Series
+AU  - Hamilton, James D.
+AB  - The previous chapter investigated statistical inference for univariate processes containing unit roots. This chapter develops comparable results for vector processes. The first section develops a vector version of the functional central limit theorem. Section 18.2 uses these results to generalize the analysis of Section 17.7 to vector autoregressions. Section 18.3 discusses an important problem, known as <em>spurious regression,</em> that can arise if the error term in a regression is I(1). One should be concerned about the possibility of a spurious regression whenever all the variables in a regression are I(1) and no lags of the dependent variable are included in
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.21
+EP  - 570
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 544
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.21
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Cointegration
+AU  - Hamilton, James D.
+AB  - This chapter discusses a particular class of vector unit root processes known as <em>cointegrated</em> processes. Such specifications were implicit in the “error-correction” models advocated by Davidson, Hendry, Srba, and Yeo (1978). However, a formal development of the key concepts did not come until the work of Granger (1983) and Engle and Granger (1987).  Section 19.1 introduces the concept of cointegration and develops several alternative representations of a cointegrated system. Section 19.2 discusses tests of whether a vector process is cointegrated. These tests are summarized in Table 19.1. Single-equation methods for estimating a cointegrating vector and testing a hypothesis about its
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.22
+EP  - 629
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 571
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.22
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Full-Information Maximum Likelihood Analysis of Cointegrated Systems
+AU  - Hamilton, James D.
+AB  - An (n x 1) vector y<sub>t</sub> was said to exhibit <em>h</em> cointegrating relations if there exist <em>h</em> linearly independent vectors a₁, a₂, . . . , a<sub>h</sub> such that a<sub>t</sub>’ y<sub>t</sub> is stationary. If such vectors exist, their values are not uniquely defined, since any linear combinations of a₁, a₂, . . . , a<sub>h</sub> would also be described as cointegrating vectors. The approaches described in the previous chapter sidestepped this problem by imposing normalization conditions such as a₁₁ = 1. For this normalization we would put y₁<sub>t</sub> on the left side of a regression and the other elements of
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.23
+EP  - 656
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 630
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.23
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Time Series Models of Heteroskedasticity
+AU  - Hamilton, James D.
+AB  - An autoregressive process of order <em>p</em> (denoted AR(p)) for an observed variable y, takes the form  y<sub>t</sub> = c + Φ₁y<sub>t-1</sub> + Φ₂y<sub>t-2</sub> + + Φ<sub>p</sub>y<sub>t-p</sub> + u<sub>t</sub>, [21.1.1]  where u<sub>t</sub> is white noise:  E(u<sub>t</sub>) = 0 [21.1.2]  <tex-math>$E({u_t}{u_T}) = \left\{ {\begin{array}{*{20}{c}} {{\sigma ^2}} & {for\,t = T} \\ 0 & {otherwise.} \\ \end{array} } \right.$</tex-math> [21.1.3]  The process is covariance-stationary provided that the roots of  1 - Φ₁z - Φ₂z² - . . . - Φ<sub>p</sub>z<sup>p</sup> = 0  are outside the unit circle. The optimal linear forecast of the level of y<sub>t</sub> for an AR(p) process is  <tex-math>${\text{\hat{E} }}({y_t}|{y_{t - 1}},\,{y_{t - 2}}, \cdots ) - c + {\phi _1}{y_{t - 1}} + {\phi _2}{y_{t - 2}} + \cdots + {\phi _p}{y_{t - p}}$</tex-math> [21.1.4]  where <tex-math>${\text{\hat E}}({y_t}|{y_{t - 1}},\,{y_{t - 2}}, \cdots )$</tex-math> denotes the linear projection of yt on a constant and (y<sub>t-₁</sub>, y<sub>t-₂</sub>, . . .
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.24
+EP  - 676
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 657
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.24
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Modeling Time Series with Changes in Regime
+AU  - Hamilton, James D.
+AB  - Many variables undergo episodes in which the behavior of the series seems to change quite dramatically. A striking example is provided by Figure 22.1, which is taken from Rogers’s (1992) study of the volume of dollar-denominated accounts held in Mexican banks. The Mexican government adopted various measures in 1982 to try to discourage the use of such accounts, and the effects are quite dramatic in a plot of the series.  Similar dramatic breaks will be seen if one follows almost any macroeconomic or financial time series for a sufficiently long period. Such apparent changes in the time series process can
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.25
+EP  - 703
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 677
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.25
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Mathematical Review
+AU  - Hamilton, James D.
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.26
+EP  - 750
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 704
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.26
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Statistical Tables
+AU  - Hamilton, James D.
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.27
+EP  - 768
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 751
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.27
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Answers to Selected Exercises
+AU  - Hamilton, James D.
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.28
+EP  - 785
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 769
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.28
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Greek Letters and Mathematical Symbols Used in the Text
+AU  - Hamilton, James D.
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.29
+EP  - 788
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 786
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.29
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Author Index
+AU  - Hamilton, James D.
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.30
+EP  - 791
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 789
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.30
+Y2  - 2026/10/21/
+ER  - 
+
+
+
+
+Provider: JSTOR http://www.jstor.org
+Database: JSTOR
+Content: text/plain; charset="UTF-8"
+
+
+TY  - CHAP
+TI  - Subject Index
+AU  - Hamilton, James D.
+DB  - JSTOR
+DO  - 10.2307/j.ctv14jx6sm.31
+EP  - 802
+PB  - Princeton University Press
+PY  - 1994
+SN  - null
+SP  - 792
+T2  - Time Series Analysis
+UR  - http://www.jstor.org/stable/j.ctv14jx6sm.31
+Y2  - 2026/10/21/
+ER  - 
